@@ -1,0 +1,26 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8765,
+    "max_clients": 5
+  },
+  "screen": {
+    "fps": 30,
+    "quality": 80,
+    "width": 1920,
+    "height": 1080
+  },
+  "security": {
+    "use_tls": false,
+    "cert_file": "cert.pem",
+    "key_file": "key.pem",
+    "max_auth_attempts": 3,
+    "block_duration_minutes": 5
+  },
+  "performance": {
+    "enable_adaptive_quality": true,
+    "min_fps": 15,
+    "max_fps": 60,
+    "buffer_size": 10
+  }
+}
